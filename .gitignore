@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+build/
+.DS_Store
+
+# User Data & Databases
+/uploads/
+/transcripts/
+/chunks/
+/database/
+/vectordb/
+*.db
+*.sqlite3
+
+# Scratch & Temporary Scripts
+scratch_*.py
+test_run.py
+test_pipeline.py
